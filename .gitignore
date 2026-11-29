@@ -1,2 +1,8 @@
 .sass-cache
 config.codekit3
+
+plan/
+# 기존 화면 백업
+backup/
+docs/
+.DS_Store
