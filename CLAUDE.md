@@ -35,8 +35,6 @@ is kept only in `backup/` and must not be referenced by the live site.
   selector list near the top, so new label-like classes may need to be added there.
 - Layout is a single centered column (`.page`, max-width 720px). Responsive rules are two
   `@media (max-width:560px)` blocks at the bottom.
-- `.vscode/settings.json` still contains Live Sass Compile settings left over from the old setup.
-  They are unused now.
 
 ## Structure of `index.html`
 

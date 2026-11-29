@@ -6,3 +6,4 @@ plan/
 backup/
 docs/
 .DS_Store
+.vscode/
